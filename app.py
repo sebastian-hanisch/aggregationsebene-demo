@@ -297,7 +297,7 @@ $$ r_{\text{beob}} = \rho\sqrt{r_x r_y}, \qquad \hat\rho = \frac{r_{\text{beob}}
 
 $$ \sum_{g,t}(x_{gt}-\bar x)(y_{gt}-\bar y) = \sum_{g,t}(x_{gt}-\bar x_g)(y_{gt}-\bar y_g) + T\sum_g(\bar x_g-\bar x)(\bar y_g-\bar y) $$
 
-**Quellen.** Der Name Thorndike (Range Restriction, Einschränkung des Wertebereichs) wird hier ohne Literaturangabe genannt; die Formeln sind durch unabhängige Rechenwege (Tests gegen scipy, Simulationen und Schleifenfassungen) und die Messungen der Experimente gestützt.
+**Quellen.** Die Formel für die Auswahl nach $X$ ist die Umkehrung der Korrekturformel für die direkte Einschränkung des Wertebereichs (Range Restriction), „Thorndike, Fall 2“, die auf Pearson 1903 zurückgeht; gelesen bei M. Wiberg und A. Sundström, *Practical Assessment, Research & Evaluation* 14(5), 2009, Gleichung 1. Pearson 1903 und Thorndike 1949 sind nicht selbst gelesen. Die Formeln sind außerdem durch unabhängige Rechenwege (Tests gegen scipy, Simulationen und Schleifenfassungen) und die Messungen der Experimente gestützt.
         """
     )
 

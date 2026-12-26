@@ -129,8 +129,11 @@ def test_claim_the_run_counts_per_cell_are_stated_in_the_readme(grid):
         assert text in README, text
 
 
-def test_claim_the_sources_sentence_names_the_two_authors_terms():
-    assert "Die Namen Thorndike (Range Restriction, Einschränkung des Wertebereichs) und Fisher-z werden hier ohne Literaturangabe genannt" in README and "keine Literaturangaben" not in README
+def test_claim_the_sources_for_thorndike_and_fisher_z_are_named():
+    """Thorndike Fall 2 (Wiberg/Sundström 2009) und Fisher-z (Efron/Hastie 2016) stehen mit gelesener Quelle da; die Originale sind als nicht selbst gelesen gekennzeichnet."""
+    for text in ("M. Wiberg und A. Sundström, Practical Assessment, Research & Evaluation 14(5), 2009", "Computer Age Statistical Inference, 2016, Abschnitt 11.1",
+                 "Pearson 1903, Thorndike 1949 und Fishers Originalarbeit sind nicht selbst gelesen"):
+        assert text in README, text
 
 
 def test_claim_the_attenuation_statements(grid):

@@ -108,7 +108,7 @@ Alle Zahlen stehen in `tests/test_claims.py` (Raster-Werte gegen die JSON-Datei,
 - **Alle Standorte sind gleich verteilt.** Mehrebenenmodelle mit Zufallseffekten und die Intraklassenkorrelation sind nicht gebaut.
 - **Das einzige Gedächtnis ist die Welle.** Trends und Saisonmuster (Stück 4) und räumliche Aggregation (Gebietszuschnitt) fehlen.
 - **Erwartet heißt Verhältnis der Erwartungswerte.** Bei wenigen Standorten weicht der Mittelwert der gemessenen r davon merklich ab (10 Standorte: erwartet 0,115 für alle Standort-Tage, gemessen 0,071).
-- **Quellen:** Die Namen Thorndike (Range Restriction, Einschränkung des Wertebereichs) und Fisher-z werden hier ohne Literaturangabe genannt; die Formeln sind durch unabhängige Rechenwege (unten) und die Messungen gestützt.
+- **Quellen:** Die Formel für die Auswahl nach X ist die Umkehrung der Korrekturformel für die direkte Einschränkung des Wertebereichs (Range Restriction), „Thorndike, Fall 2“, die auf Pearson 1903 zurückgeht; gelesen bei M. Wiberg und A. Sundström, Practical Assessment, Research & Evaluation 14(5), 2009, Gleichung 1. Fisher-z (½ ln((1 + r)/(1 − r)), bei bivariat normalverteilten Daten ungefähr normalverteilt mit Varianz 1/(n − 3)): B. Efron und T. Hastie, Computer Age Statistical Inference, 2016, Abschnitt 11.1, Gl. 11.11 und Gl. 11.12. Pearson 1903, Thorndike 1949 und Fishers Originalarbeit sind nicht selbst gelesen. Die Formeln der Demo sind außerdem durch unabhängige Rechenwege (unten) und die Messungen gestützt.
 
 ## Verifikation
 
